@@ -1,0 +1,21 @@
+BOIA 2.2 — CÓMO OBTENER EL APK SIN PC
+
+Este ZIP contiene el proyecto Android, no un APK ya compilado.
+
+La compilación está configurada en .github/workflows/build-apk.yml para ejecutarse en la nube.
+
+1. Descomprime este ZIP en tu teléfono.
+2. En GitHub, crea un repositorio vacío.
+3. Sube todos los archivos y carpetas del proyecto al repositorio. Mantén la carpeta .github/workflows en esa ruta exacta.
+4. Abre la pestaña Actions del repositorio.
+5. Selecciona “Build BOIA 2.2 APK” y pulsa “Run workflow”.
+6. Cuando finalice, abre la ejecución y descarga el artefacto “BOIA-2.2-APK”.
+7. Extrae el archivo app-debug.apk e instálalo en Android. Puede aparecer el permiso habitual para instalar apps desde esa fuente.
+
+El APK de depuración se firma automáticamente para pruebas y no es una publicación de Google Play.
+
+IMPORTANTE:
+- No subas claves secretas ni tokens a un repositorio público.
+- La IA de texto y los modelos visuales descargan sus pesos al dispositivo al cargarse por primera vez.
+- La generación local DreamLite es experimental, requiere WebGPU y descarga alrededor de 3,6 GB. Puede que tu teléfono no tenga memoria o GPU suficientes.
+- La función de análisis de imágenes requiere cargar Florence-2 Base por separado.
